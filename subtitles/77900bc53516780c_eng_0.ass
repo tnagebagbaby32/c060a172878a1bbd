@@ -1,0 +1,297 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:05.24,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.08,0:00:08.16,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.24,0:00:11.36,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:11.96,0:00:14.16,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.24,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.48,0:00:20.40,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.48,0:00:25.24,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.84,0:00:28.40,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.48,0:00:31.32,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.40,0:00:34.36,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.44,0:00:37.28,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.36,0:00:43.00,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:29.00,0:01:32.72,Default,,0,0,0,,My wife has been kidnapped by
+Dialogue: 0,0:01:33.36,0:01:35.28,Default,,0,0,0,,{\i1}the Gonohom Monster!{\i0}
+Dialogue: 0,0:01:35.36,0:01:37.28,Default,,0,0,0,,Then it's not a problem.
+Dialogue: 0,0:01:37.36,0:01:40.68,Default,,0,0,0,,We'll just get into the video game world\Nand save your wife.
+Dialogue: 0,0:01:40.76,0:01:41.96,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:01:42.04,0:01:44.16,Default,,0,0,0,,Flaming Kick of Handsomeness!
+Dialogue: 0,0:01:48.44,0:01:50.88,Default,,0,0,0,,I will be waiting at the final stage!
+Dialogue: 0,0:01:50.96,0:01:54.20,Default,,0,0,0,,Mama Zila!
+Dialogue: 0,0:01:54.28,0:01:57.16,Default,,0,0,0,,MAMA ZILA ATTACKS
+Dialogue: 0,0:02:01.32,0:02:03.56,Default,,0,0,0,,-We need to save Mama Zila!\N-Yes!
+Dialogue: 0,0:02:03.64,0:02:06.40,Default,,0,0,0,,We have to reunite Mr. Papa and Mama Zila.
+Dialogue: 0,0:02:07.36,0:02:10.68,Default,,0,0,0,,Thank you, my students.
+Dialogue: 0,0:02:10.76,0:02:12.32,Default,,0,0,0,,Come on, let's go!
+Dialogue: 0,0:02:34.24,0:02:36.32,Default,,0,0,0,,What sort of place is this?
+Dialogue: 0,0:02:39.72,0:02:42.64,Default,,0,0,0,,We've finally made it\Nto Spick and Span Castle!
+Dialogue: 0,0:02:42.72,0:02:44.00,Default,,0,0,0,,What's special about it?
+Dialogue: 0,0:02:44.08,0:02:48.16,Default,,0,0,0,,This is where I was defeated 15 years ago!
+Dialogue: 0,0:02:54.76,0:02:57.00,Default,,0,0,0,,You have finally arrived.
+Dialogue: 0,0:02:57.08,0:02:59.76,Default,,0,0,0,,Wait for me, my wife!
+Dialogue: 0,0:02:59.84,0:03:02.44,Default,,0,0,0,,Your husband is coming!
+Dialogue: 0,0:03:04.24,0:03:05.84,Default,,0,0,0,,Come fight me first.
+Dialogue: 0,0:03:13.16,0:03:18.88,Default,,0,0,0,,Get ready for your punishment,\NGonohom Monster!
+Dialogue: 0,0:03:18.96,0:03:21.48,Default,,0,0,0,,Shoot that monster down!
+Dialogue: 0,0:03:42.64,0:03:43.68,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:03:47.84,0:03:50.92,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:03:53.20,0:03:54.56,Default,,0,0,0,,Your journey ends here.
+Dialogue: 0,0:03:55.64,0:03:59.48,Default,,0,0,0,,It seems like you have pushed me too far.
+Dialogue: 0,0:04:01.52,0:04:03.12,Default,,0,0,0,,You are going to regret it.
+Dialogue: 0,0:04:19.72,0:04:21.52,Default,,0,0,0,,Yeah! We made it!
+Dialogue: 0,0:04:26.40,0:04:27.64,Default,,0,0,0,,I can't believe it.
+Dialogue: 0,0:04:27.72,0:04:31.72,Default,,0,0,0,,I finally made it to the final stage.
+Dialogue: 0,0:04:31.80,0:04:36.12,Default,,0,0,0,,After 15 long years, he finally did it.
+Dialogue: 0,0:04:36.20,0:04:37.84,Default,,0,0,0,,Don't be too happy.
+Dialogue: 0,0:04:37.92,0:04:39.72,Default,,0,0,0,,We are not done yet.
+Dialogue: 0,0:04:43.68,0:04:47.00,Default,,0,0,0,,I wonder what the final monster boss\Nlooks like.
+Dialogue: 0,0:04:47.08,0:04:50.92,Default,,0,0,0,,What is more important is,\Nwhat does Mama Zila look like?
+Dialogue: 0,0:04:51.68,0:04:54.28,Default,,0,0,0,,She must look like Papa Zola, right?
+Dialogue: 0,0:05:02.92,0:05:05.44,Default,,0,0,0,,This room is so tidy.
+Dialogue: 0,0:05:05.52,0:05:07.20,Default,,0,0,0,,Who's there?
+Dialogue: 0,0:05:18.32,0:05:21.44,Default,,0,0,0,,Oh, my dear husband!
+Dialogue: 0,0:05:27.88,0:05:30.00,Default,,0,0,0,,Oh, my dear wife!
+Dialogue: 0,0:05:33.88,0:05:37.80,Default,,0,0,0,,What is with this lovey-dovey stuff?\NIt's disgusting!
+Dialogue: 0,0:05:37.88,0:05:40.32,Default,,0,0,0,,Where is the final boss?
+Dialogue: 0,0:05:45.00,0:05:47.16,Default,,0,0,0,,Don't mind me, just passing through.
+Dialogue: 0,0:05:48.04,0:05:50.04,Default,,0,0,0,,Bye!
+Dialogue: 0,0:05:54.76,0:05:57.24,Default,,0,0,0,,Did the final boss monster just run away?
+Dialogue: 0,0:05:59.08,0:06:03.16,Default,,0,0,0,,What a coward! Seems like\Nthe final stage boss has run away.
+Dialogue: 0,0:06:03.24,0:06:05.28,Default,,0,0,0,,We have won this video game!
+Dialogue: 0,0:06:06.04,0:06:07.00,Default,,0,0,0,,Really?
+Dialogue: 0,0:06:09.24,0:06:13.60,Default,,0,0,0,,I was about to teach him a lesson,\Nbut he already ran away.
+Dialogue: 0,0:06:14.44,0:06:16.44,Default,,0,0,0,,You are really awesome, darling!
+Dialogue: 0,0:06:17.28,0:06:19.48,Default,,0,0,0,,Who are these two boys?
+Dialogue: 0,0:06:19.56,0:06:21.72,Default,,0,0,0,,Let me introduce myself.
+Dialogue: 0,0:06:21.80,0:06:24.64,Default,,0,0,0,,This is BoBoiBoy. And I am Gopal.
+Dialogue: 0,0:06:24.72,0:06:27.08,Default,,0,0,0,,I am Teacher Papa's favorite student.
+Dialogue: 0,0:06:27.16,0:06:31.08,Default,,0,0,0,,Since when are you my favorite student?
+Dialogue: 0,0:06:31.72,0:06:34.76,Default,,0,0,0,,You are a teacher now? Wow.
+Dialogue: 0,0:06:34.84,0:06:37.44,Default,,0,0,0,,I am so proud of you, darling.
+Dialogue: 0,0:06:38.20,0:06:43.24,Default,,0,0,0,,Enough. What's important is\Nthat you are safe now.
+Dialogue: 0,0:06:44.16,0:06:47.20,Default,,0,0,0,,Come, I want to surprise you
+Dialogue: 0,0:06:47.28,0:06:51.60,Default,,0,0,0,,by taking you to my new world.
+Dialogue: 0,0:06:52.72,0:06:55.48,Default,,0,0,0,,A surprise? I like surprises.
+Dialogue: 0,0:06:55.56,0:06:58.16,Default,,0,0,0,,Adu Du, take us out now.
+Dialogue: 0,0:06:58.24,0:07:00.76,Default,,0,0,0,,All right. Get ready!
+Dialogue: 0,0:07:10.92,0:07:12.28,Default,,0,0,0,,Welcome back!
+Dialogue: 0,0:07:13.04,0:07:14.16,Default,,0,0,0,,We made it!
+Dialogue: 0,0:07:14.24,0:07:15.36,Default,,0,0,0,,Well done, everyone.
+Dialogue: 0,0:07:15.96,0:07:18.48,Default,,0,0,0,,Ouch, my head hurts so bad.
+Dialogue: 0,0:07:24.04,0:07:25.96,Default,,0,0,0,,Ouch.
+Dialogue: 0,0:07:30.44,0:07:32.56,Default,,0,0,0,,How did they end up together?
+Dialogue: 0,0:07:32.64,0:07:35.04,Default,,0,0,0,,What do you mean by that?
+Dialogue: 0,0:07:35.96,0:07:36.80,Default,,0,0,0,,Nothing.
+Dialogue: 0,0:07:36.88,0:07:40.16,Default,,0,0,0,,Are we there yet, darling?\NWhere are the surprises?
+Dialogue: 0,0:07:40.24,0:07:41.96,Default,,0,0,0,,Yes, we have arrived.
+Dialogue: 0,0:07:42.84,0:07:45.76,Default,,0,0,0,,But don't open your eyes yet,\Ndarling. Be patient.
+Dialogue: 0,0:07:45.84,0:07:48.12,Default,,0,0,0,,Be patient for what? Let me take that off.
+Dialogue: 0,0:07:49.56,0:07:51.40,Default,,0,0,0,,Your husband has a mustache now.
+Dialogue: 0,0:07:52.24,0:07:53.84,Default,,0,0,0,,Hey, what have you done?
+Dialogue: 0,0:07:57.20,0:07:59.08,Default,,0,0,0,,Close your eyes again, darling.
+Dialogue: 0,0:08:00.60,0:08:01.76,Default,,0,0,0,,Why?
+Dialogue: 0,0:08:01.84,0:08:03.88,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:08:08.56,0:08:10.72,Default,,0,0,0,,Why is everything messy?
+Dialogue: 0,0:08:15.08,0:08:17.80,Default,,0,0,0,,Nothing to worry about, darling.\NIt's a bachelor pad.
+Dialogue: 0,0:08:17.88,0:08:20.04,Default,,0,0,0,,-A bachelor pad? I am marr--\N-Hey.
+Dialogue: 0,0:08:22.20,0:08:23.96,Default,,0,0,0,,CDs in the plate holder.
+Dialogue: 0,0:08:24.04,0:08:25.32,Default,,0,0,0,,Posters are not aligned.
+Dialogue: 0,0:08:26.16,0:08:28.32,Default,,0,0,0,,A bucket as a lampshade?
+Dialogue: 0,0:08:28.40,0:08:30.04,Default,,0,0,0,,These all are DIY projects!
+Dialogue: 0,0:08:33.96,0:08:37.24,Default,,0,0,0,,-What's wrong, Mr. Papa?\N-Nothing.
+Dialogue: 0,0:08:38.00,0:08:40.88,Default,,0,0,0,,Mama Zila is just\Nslowly turning into an OCD monster.
+Dialogue: 0,0:08:42.96,0:08:45.36,Default,,0,0,0,,-Turning into a monster?\N-Turning into a monster?
+Dialogue: 0,0:08:51.00,0:08:53.36,Default,,0,0,0,,Clean everything up right this instant!
+Dialogue: 0,0:08:53.44,0:08:55.64,Default,,0,0,0,,Or feel the wrath of Mama Zila!
+Dialogue: 0,0:08:55.72,0:08:59.20,Default,,0,0,0,,Oh man! Why did you ruin my roof?
+Dialogue: 0,0:08:59.28,0:09:02.84,Default,,0,0,0,,My darling, please don't be like this.\NYou are embarrassing me.
+Dialogue: 0,0:09:06.08,0:09:08.88,Default,,0,0,0,,Looks like everything in this world\Nis messy!
+Dialogue: 0,0:09:17.76,0:09:20.52,Default,,0,0,0,,Blue must be with blue. Red with red.
+Dialogue: 0,0:09:24.36,0:09:26.16,Default,,0,0,0,,Why there is a lorry here?
+Dialogue: 0,0:09:31.08,0:09:34.52,Default,,0,0,0,,This can't be happening.\NBoBoiBoy Elemental Split!
+Dialogue: 0,0:09:40.00,0:09:41.68,Default,,0,0,0,,Go stop Mama Zila.
+Dialogue: 0,0:09:41.76,0:09:43.32,Default,,0,0,0,,I will look for a solution.
+Dialogue: 0,0:09:43.40,0:09:44.96,Default,,0,0,0,,-All right.\N-All right.
+Dialogue: 0,0:09:46.52,0:09:49.00,Default,,0,0,0,,Mr. Papa, why is this happening?
+Dialogue: 0,0:09:54.56,0:09:57.40,Default,,0,0,0,,You can't see me.
+Dialogue: 0,0:09:58.48,0:09:59.44,Default,,0,0,0,,Teacher!
+Dialogue: 0,0:10:01.08,0:10:01.92,Default,,0,0,0,,Yes.
+Dialogue: 0,0:10:02.52,0:10:04.20,Default,,0,0,0,,You are trying to run away?
+Dialogue: 0,0:10:04.80,0:10:07.64,Default,,0,0,0,,Run away? What kind of joke is that?
+Dialogue: 0,0:10:08.48,0:10:12.00,Default,,0,0,0,,Justice never runs away.
+Dialogue: 0,0:10:12.08,0:10:15.40,Default,,0,0,0,,I am taking in these clothes.\NIt's going to rain soon.
+Dialogue: 0,0:10:15.48,0:10:18.20,Default,,0,0,0,,Rain? It's very bright and sunny.
+Dialogue: 0,0:10:18.28,0:10:19.88,Default,,0,0,0,,Why is Mama Zila a monster?
+Dialogue: 0,0:10:22.76,0:10:23.76,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:10:28.60,0:10:30.96,Default,,0,0,0,,Mama Zila, stop!
+Dialogue: 0,0:10:39.24,0:10:41.96,Default,,0,0,0,,Actually, Mama Zila
+Dialogue: 0,0:10:42.04,0:10:46.64,Default,,0,0,0,,will turn into a monster\Nwhenever she sees anything messy.
+Dialogue: 0,0:10:46.72,0:10:48.20,Default,,0,0,0,,She is OCD, you know?
+Dialogue: 0,0:10:49.28,0:10:50.60,Default,,0,0,0,,What is "OCD?"
+Dialogue: 0,0:10:50.68,0:10:55.04,Default,,0,0,0,,You know, one of those CD\Nand DVD type of things.
+Dialogue: 0,0:10:56.48,0:10:58.64,Default,,0,0,0,,Yaya, what is "OCD"?
+Dialogue: 0,0:10:58.72,0:11:01.76,Default,,0,0,0,,{\i1}OCD stands{\i0}\N{\i1}for Obsessive-Compulsive Disorder.{\i0}
+Dialogue: 0,0:11:03.28,0:11:07.64,Default,,0,0,0,,{\i1}It means they can't see any mess{\i0}\N{\i1}or disorganized stuff.{\i0}
+Dialogue: 0,0:11:07.72,0:11:09.84,Default,,0,0,0,,{\i1}If they do, they will tidy it up.{\i0}
+Dialogue: 0,0:11:11.08,0:11:12.48,Default,,0,0,0,,That sounds like you!
+Dialogue: 0,0:11:12.56,0:11:13.52,Default,,0,0,0,,{\i1}What did you say?{\i0}
+Dialogue: 0,0:11:15.48,0:11:19.40,Default,,0,0,0,,That's why when Mama Zila was\Nheld captive in the castle,
+Dialogue: 0,0:11:19.48,0:11:22.04,Default,,0,0,0,,{\i1}her room was all clean and tidy.{\i0}
+Dialogue: 0,0:11:22.12,0:11:25.44,Default,,0,0,0,,{\i1}Everything has to be in the right place.{\i0}
+Dialogue: 0,0:11:25.52,0:11:28.48,Default,,0,0,0,,And most important,\Nit has to be symmetrical!
+Dialogue: 0,0:11:29.60,0:11:33.04,Default,,0,0,0,,One more thing.\NThe Gonohom Monster is actually kind.
+Dialogue: 0,0:11:33.12,0:11:37.40,Default,,0,0,0,,He just wanted to prevent Mama Zila\Nfrom destroying the game world.
+Dialogue: 0,0:11:38.80,0:11:43.56,Default,,0,0,0,,So, the final boss\Nis actually Mama Zila herself?
+Dialogue: 0,0:11:43.64,0:11:47.20,Default,,0,0,0,,Yes! Spot on, young man.
+Dialogue: 0,0:11:47.28,0:11:52.76,Default,,0,0,0,,So, the crab monster that ran away\Nran because it was scared of her?
+Dialogue: 0,0:11:52.84,0:11:53.76,Default,,0,0,0,,Not of us?
+Dialogue: 0,0:11:53.84,0:11:57.56,Default,,0,0,0,,Yes, spot on again, young man.
+Dialogue: 0,0:11:57.64,0:11:59.64,Default,,0,0,0,,You should have told us earlier!
+Dialogue: 0,0:11:59.72,0:12:01.76,Default,,0,0,0,,I did tell you. Don't you remember?
+Dialogue: 0,0:12:01.84,0:12:04.48,Default,,0,0,0,,Before we went into the game world?
+Dialogue: 0,0:12:04.56,0:12:06.68,Default,,0,0,0,,I told you, right? Didn't you hear?
+Dialogue: 0,0:12:06.76,0:12:09.60,Default,,0,0,0,,-No, you did not!\N-Oh, I didn't?
+Dialogue: 0,0:12:10.92,0:12:14.96,Default,,0,0,0,,Actually, I just wanted Mama Zila
+Dialogue: 0,0:12:15.04,0:12:17.00,Default,,0,0,0,,back by my side.
+Dialogue: 0,0:12:17.76,0:12:21.52,Default,,0,0,0,,Never mind.\NLet's solve this problem together.
+Dialogue: 0,0:12:21.60,0:12:24.20,Default,,0,0,0,,Thank you, my friend.
+Dialogue: 0,0:12:24.28,0:12:27.72,Default,,0,0,0,,You are welcome.\NBut you have to pay for that hole.
+Dialogue: 0,0:12:27.80,0:12:30.92,Default,,0,0,0,,Sure. It's not a problem.\NBut I will pay later.
+Dialogue: 0,0:12:35.44,0:12:37.00,Default,,0,0,0,,Here, take this.
+Dialogue: 0,0:12:38.76,0:12:42.12,Default,,0,0,0,,Why are there so many gaps?\NWho taught you guys to park?
+Dialogue: 0,0:12:42.20,0:12:44.44,Default,,0,0,0,,This is bad! Our attacks are not working!
+Dialogue: 0,0:12:51.04,0:12:52.68,Default,,0,0,0,,Okay. Only one more left.
+Dialogue: 0,0:13:04.76,0:13:05.80,Default,,0,0,0,,Come here, you!
+Dialogue: 0,0:13:10.52,0:13:11.88,Default,,0,0,0,,Lightning Speed!
+Dialogue: 0,0:13:19.56,0:13:21.52,Default,,0,0,0,,Now it looks nice.
+Dialogue: 0,0:13:23.64,0:13:25.04,Default,,0,0,0,,What happened?
+Dialogue: 0,0:13:25.12,0:13:26.84,Default,,0,0,0,,Our attacks are not working.
+Dialogue: 0,0:13:26.92,0:13:28.48,Default,,0,0,0,,We can't stop Mama Zila.
+Dialogue: 0,0:13:29.92,0:13:31.88,Default,,0,0,0,,Hurricane Atta--
+Dialogue: 0,0:13:32.56,0:13:33.96,Default,,0,0,0,,Wear your hat properly.
+Dialogue: 0,0:13:34.04,0:13:36.04,Default,,0,0,0,,Zip your shirt to the top.
+Dialogue: 0,0:13:37.12,0:13:39.16,Default,,0,0,0,,This is much better.
+Dialogue: 0,0:13:39.24,0:13:40.40,Default,,0,0,0,,{\an8}What is that?
+Dialogue: 0,0:13:43.08,0:13:45.24,Default,,0,0,0,,Why are the buildings not uniform?
+Dialogue: 0,0:13:45.32,0:13:47.36,Default,,0,0,0,,What will she do with those?
+Dialogue: 0,0:13:47.44,0:13:50.12,Default,,0,0,0,,All of them should be the same height!
+Dialogue: 0,0:13:56.36,0:13:59.56,Default,,0,0,0,,This one needs to be lower.\NAnd this one too.
+Dialogue: 0,0:13:59.64,0:14:02.48,Default,,0,0,0,,This one should be higher.
+Dialogue: 0,0:14:07.16,0:14:09.12,Default,,0,0,0,,Stop it, my darling.
+Dialogue: 0,0:14:09.20,0:14:11.64,Default,,0,0,0,,You will ruin this whole town!
+Dialogue: 0,0:14:13.16,0:14:14.36,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:14:16.16,0:14:19.08,Default,,0,0,0,,How could you forget me, my darling?
+Dialogue: 0,0:14:19.16,0:14:20.76,Default,,0,0,0,,Just because you are now--
+Dialogue: 0,0:14:21.52,0:14:22.64,Default,,0,0,0,,Teacher!
+Dialogue: 0,0:14:25.12,0:14:27.00,Default,,0,0,0,,Thunderstorm Blade!
+Dialogue: 0,0:14:29.44,0:14:31.12,Default,,0,0,0,,Why are all of them crooked?
+Dialogue: 0,0:14:32.36,0:14:34.12,Default,,0,0,0,,Here, take them back.
+Dialogue: 0,0:14:38.64,0:14:41.08,Default,,0,0,0,,Stop! Earth Golem!
+Dialogue: 0,0:14:50.92,0:14:54.44,Default,,0,0,0,,Stop it! Don't hurt my wife!
+Dialogue: 0,0:14:55.16,0:14:58.72,Default,,0,0,0,,Don't you pity my wife?
+Dialogue: 0,0:14:58.80,0:15:01.48,Default,,0,0,0,,The problem is, she will destroy the town.
+Dialogue: 0,0:15:01.56,0:15:04.32,Default,,0,0,0,,That's your problem, not mine.
+Dialogue: 0,0:15:06.52,0:15:07.60,Default,,0,0,0,,Let me go.
+Dialogue: 0,0:15:07.68,0:15:10.84,Default,,0,0,0,,Please, BoBoiBoy.\NLook for another solution.
+Dialogue: 0,0:15:11.60,0:15:14.36,Default,,0,0,0,,I will give you tips\Nfor your mathematics test.
+Dialogue: 0,0:15:14.44,0:15:16.44,Default,,0,0,0,,Tell us the answers\Nto questions one to 35!
+Dialogue: 0,0:15:16.52,0:15:19.24,Default,,0,0,0,,I said tips! Don't you know what a tip is?
+Dialogue: 0,0:15:19.32,0:15:20.96,Default,,0,0,0,,I didn't say answers!
+Dialogue: 0,0:15:21.04,0:15:24.00,Default,,0,0,0,,Did you fail your language class?
+Dialogue: 0,0:15:26.32,0:15:30.60,Default,,0,0,0,,I have an idea! We need to get Mama Zila\Nback into the videogame world!
+Dialogue: 0,0:15:31.48,0:15:35.56,Default,,0,0,0,,She doesn't want to go back in there.\NShe wants to arrange the town.
+Dialogue: 0,0:15:35.64,0:15:38.44,Default,,0,0,0,,Yes. If she goes back in the game,\Nshe will ruin it.
+Dialogue: 0,0:15:38.52,0:15:41.52,Default,,0,0,0,,It's okay. I have the most awesome plan.
+Dialogue: 0,0:15:41.60,0:15:43.08,Default,,0,0,0,,Huh? What plan?
+Dialogue: 0,0:15:49.92,0:15:52.72,Default,,0,0,0,,She can't see the city!\NContinue the sandstorm!
+Dialogue: 0,0:15:57.04,0:15:58.24,Default,,0,0,0,,Push!
+Dialogue: 0,0:16:04.72,0:16:06.84,Default,,0,0,0,,Who is messing with these plants?
+Dialogue: 0,0:16:11.92,0:16:13.88,Default,,0,0,0,,It does work. More!
+Dialogue: 0,0:16:13.96,0:16:15.20,Default,,0,0,0,,Lightning Speed!
+Dialogue: 0,0:16:26.40,0:16:27.60,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:16:27.68,0:16:29.12,Default,,0,0,0,,Now it's my turn.
+Dialogue: 0,0:16:29.20,0:16:31.56,Default,,0,0,0,,Margarine Road Transformation!
+Dialogue: 0,0:16:40.12,0:16:41.88,Default,,0,0,0,,ONE HOUR LATER…
+Dialogue: 0,0:16:46.76,0:16:49.80,Default,,0,0,0,,Mama Zila. Look at this.
+Dialogue: 0,0:17:10.24,0:17:12.72,Default,,0,0,0,,-We are all here. Adu Du!\N-Ready.
+Dialogue: 0,0:17:12.80,0:17:14.80,Default,,0,0,0,,-Start it up!\N-All right!
+Dialogue: 0,0:17:29.40,0:17:31.32,Default,,0,0,0,,Quick! Mess everything up!
+Dialogue: 0,0:17:31.40,0:17:32.44,Default,,0,0,0,,-Got it!\N-Got it!
+Dialogue: 0,0:17:34.40,0:17:36.48,Default,,0,0,0,,Don't!
+Dialogue: 0,0:17:37.16,0:17:39.24,Default,,0,0,0,,It's working! Mess it up even more!
+Dialogue: 0,0:17:39.32,0:17:40.36,Default,,0,0,0,,Got it!
+Dialogue: 0,0:17:44.80,0:17:46.60,Default,,0,0,0,,Put all the stuff down.
+Dialogue: 0,0:17:47.32,0:17:49.64,Default,,0,0,0,,You can't hit me!
+Dialogue: 0,0:17:49.72,0:17:51.48,Default,,0,0,0,,Here, take this.
+Dialogue: 0,0:17:55.96,0:17:57.88,Default,,0,0,0,,Ouch.
+Dialogue: 0,0:17:57.96,0:18:00.16,Default,,0,0,0,,Goodness! He's already knocked out?
+Dialogue: 0,0:18:00.24,0:18:02.40,Default,,0,0,0,,This is the final boss attack.
+Dialogue: 0,0:18:02.48,0:18:04.32,Default,,0,0,0,,Once you get hit, it's over!
+Dialogue: 0,0:18:04.40,0:18:07.88,Default,,0,0,0,,This former student of mine\Nwas a good boy.
+Dialogue: 0,0:18:07.96,0:18:09.20,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:18:11.48,0:18:13.44,Default,,0,0,0,,Ouch, my head.
+Dialogue: 0,0:18:13.52,0:18:16.04,Default,,0,0,0,,I am not ready yet!
+Dialogue: 0,0:18:16.12,0:18:17.64,Default,,0,0,0,,Please play properly.
+Dialogue: 0,0:18:19.00,0:18:22.84,Default,,0,0,0,,Seems like the world can only rely\Non Ochobot and BoBoiBoy!
+Dialogue: 0,0:18:22.92,0:18:26.44,Default,,0,0,0,,Mama Zila's health bar is almost empty!
+Dialogue: 0,0:18:26.52,0:18:30.16,Default,,0,0,0,,{\an8}Where do you think you are going?\NHow dare you mess my room up?
+Dialogue: 0,0:18:39.60,0:18:41.16,Default,,0,0,0,,Split into three!
+Dialogue: 0,0:18:42.24,0:18:44.56,Default,,0,0,0,,BoBoiBoy Elemental Split!
+Dialogue: 0,0:18:48.16,0:18:51.12,Default,,0,0,0,,-Earth Punch!\N-Whirling Cyclone!
+Dialogue: 0,0:18:51.20,0:18:53.40,Default,,0,0,0,,Thunderstorm Slash!
+Dialogue: 0,0:19:01.32,0:19:04.64,Default,,0,0,0,,No!
+Dialogue: 0,0:19:22.68,0:19:24.36,Default,,0,0,0,,-Awesome.\N-Awesome.
+Dialogue: 0,0:19:30.40,0:19:32.40,Default,,0,0,0,,Eh? What happened?
+Dialogue: 0,0:19:32.48,0:19:34.48,Default,,0,0,0,,BoBoiBoy saved you, darling.
+Dialogue: 0,0:19:35.52,0:19:37.60,Default,,0,0,0,,-Saved me?\N-Yes!
+Dialogue: 0,0:19:37.68,0:19:40.52,Default,,0,0,0,,It seems like you won't turn into\Na monster anymore.
+Dialogue: 0,0:19:41.36,0:19:43.44,Default,,0,0,0,,Your OCD curse has been lifted!
+Dialogue: 0,0:19:44.24,0:19:46.68,Default,,0,0,0,,Really? Thank you, BoBoiBoy!
+Dialogue: 0,0:19:47.68,0:19:50.28,Default,,0,0,0,,You are welcome. They helped too.
+Dialogue: 0,0:19:50.36,0:19:54.12,Default,,0,0,0,,Thank you so much, everyone. Thank you.\NHere, one ringgit each.
+Dialogue: 0,0:19:55.36,0:19:58.32,Default,,0,0,0,,-Only one ringgit?\N-What's wrong with a ringgit?
+Dialogue: 0,0:19:58.40,0:20:00.24,Default,,0,0,0,,-Give it to me then.\N-Give it back!
+Dialogue: 0,0:20:06.28,0:20:09.00,Default,,0,0,0,,Why did you tear the money?
+Dialogue: 0,0:20:12.76,0:20:14.28,Default,,0,0,0,,Come here, both of you!
+Dialogue: 0,0:20:14.36,0:20:17.92,Default,,0,0,0,,Goodness, she still has that OCD curse!
+Dialogue: 0,0:20:22.36,0:20:25.00,Default,,0,0,0,,Lucky she doesn't turn into\Na monster anymore.
+Dialogue: 0,0:20:26.20,0:20:27.16,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:20:27.76,0:20:30.40,Default,,0,0,0,,{\i1}Take my hand{\i0}
+Dialogue: 0,0:20:30.48,0:20:33.88,Default,,0,0,0,,{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:20:33.96,0:20:37.08,Default,,0,0,0,,{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:20:37.16,0:20:40.76,Default,,0,0,0,,{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:20:40.84,0:20:43.84,Default,,0,0,0,,{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:20:43.92,0:20:47.32,Default,,0,0,0,,{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:47.40,0:20:50.48,Default,,0,0,0,,{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:50.56,0:20:54.16,Default,,0,0,0,,{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:54.24,0:20:57.56,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:57.64,0:21:02.32,Default,,0,0,0,,{\i1}Come on, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:02.40,0:21:07.04,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:07.76,0:21:10.76,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:10.84,0:21:13.92,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:14.00,0:21:17.92,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:18.00,0:21:20.88,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:20.96,0:21:24.12,Default,,0,0,0,,{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:24.20,0:21:27.56,Default,,0,0,0,,{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:27.64,0:21:30.76,Default,,0,0,0,,{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:30.84,0:21:34.36,Default,,0,0,0,,{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:34.44,0:21:37.64,Default,,0,0,0,,{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:37.72,0:21:41.32,Default,,0,0,0,,{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:41.40,0:21:44.36,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:44.44,0:21:47.76,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:47.84,0:21:51.48,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:51.56,0:21:54.76,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:54.84,0:21:58.44,Default,,0,0,0,,{\i1}Hang on tight{\i0}
